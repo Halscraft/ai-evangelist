@@ -9,4 +9,4 @@ This repository shows how I think: the decisions, the trade-offs and what I lear
 - [Demos](demos/): small working examples on synthetic data
 - [CV](cv/): one-page, ATS-friendly version
 
-All examples are anonymised or invented. Views are my own, not my employer's.
+All examples are anonymised or invented.
